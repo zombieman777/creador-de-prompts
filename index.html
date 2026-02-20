@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agente Instructor de Prompts</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+    <!-- Markdown Renderer -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>> Agente Instructor de Prompts_</h1>
+            <p class="subtitle">Domina el arte de los prompts para IA generativa con feedback profesional.</p>
+        </header>
+
+        <main>
+            <section class="exercise-panel">
+                <div class="panel-header">
+                    <h2>Ejercicio Actual</h2>
+                    <span id="difficulty-badge" class="badge">Principiante</span>
+                </div>
+                <!-- Controls for exercises -->
+                <div class="exercise-controls">
+                    <button id="prev-btn" class="nav-btn">&lt; Anterior</button>
+                    <span id="exercise-counter">1 / 3</span>
+                    <button id="next-btn" class="nav-btn">Siguiente &gt;</button>
+                </div>
+                <div class="content-box">
+                    <h3 id="exercise-title">Cargando...</h3>
+                    <p id="exercise-desc">Conectando con el instructor...</p>
+                </div>
+            </section>
+
+            <section class="interaction-panel">
+                <div class="input-group">
+                    <label for="user-prompt">Tu Prompt:</label>
+                    <textarea id="user-prompt"
+                        placeholder="Describe la imagen que quieres generar basándote en el ejercicio de arriba... (Puedes escribir en Español o Inglés)"></textarea>
+                    <button id="submit-btn">Evaluar Prompt</button>
+                </div>
+
+                <div id="feedback-section" class="feedback-hidden">
+                    <div class="panel-header">
+                        <h2>Feedback del Instructor</h2>
+                    </div>
+                    <div class="content-box terminal-output" id="feedback-content">
+                        <!-- Feedback will appear here -->
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
